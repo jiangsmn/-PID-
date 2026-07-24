@@ -1,0 +1,12 @@
+# Keil临时配置文件
+*.uvoptx
+*.uvgui*
+
+# 编译产生的文件
+Objects/
+Listings/
+*.axf
+*.hex
+*.map
+*.o
+*.bak
